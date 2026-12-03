@@ -48,9 +48,12 @@ M190 S[bed_temperature_initial_layer_single] ; wait for bed temp
 ;===== Jaeitee PrintFarmButton Bed Heat Soak =====
 ; M400 U1 = wait for Resume (button tap, Printago, or printer UI).
 ; PrintFarmButton shows orange, auto-resumes after Heat soak (minutes), or skip early with a tap.
+; M106 P3 S0 = chamber/exhaust fan off for non-PLA/TPU (keeps heat in during soak; resets after resume).
 {if filament_type[initial_extruder]!="PLA" && filament_type[initial_extruder]!="TPU"}
 M140 S[bed_temperature_initial_layer_single] ; hold bed at initial-layer temp
+M106 P3 S0 ; chamber fan off during soak
 M400 U1 ; heat soak — resume to continue
+M106 P3 S0 ; chamber fan off after resume (stock filament start may raise it again later)
 {endif}
 ;===== Jaeitee PrintFarmButton Bed Heat Soak =====
 ```
@@ -58,9 +61,11 @@ M400 U1 ; heat soak — resume to continue
 **How it works with the button**
 
 1. Non-PLA/TPU job starts → bed heats → printer pauses on `M400 U1`
-2. Button shows 🟧 orange (warming)
+2. Button shows 🟧 orange (warming); chamber fan is forced off (`M106 P3 S0`) for the soak
 3. **Tap** the button to skip the soak and continue the print, **or** wait for **Heat soak (minutes)** and the button auto-sends Resume
-4. Print continues → button shows 🟩 green
+4. Print continues → chamber fan is set to 0 again on resume → button shows 🟩 green
+
+If the chamber fan still jumps to 100% later in the start sequence, check **Filament → Advanced → Filament start G-code** (e.g. Generic PETG sets `M106 P3 S255` when bed > 80°C) — that can override the soak block.
 
 ### Cool-down (after print)
 

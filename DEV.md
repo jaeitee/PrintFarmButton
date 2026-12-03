@@ -70,9 +70,12 @@ M190 S[bed_temperature_initial_layer_single] ; wait for bed temp
 ;===== Jaeitee PrintFarmButton Bed Heat Soak =====
 ; M400 U1 = wait for Resume (button tap, Printago, or printer UI).
 ; PrintFarmButton shows orange, auto-resumes after Heat soak (minutes), or skip early with a tap.
+; M106 P3 S0 = chamber/exhaust fan off for non-PLA/TPU (keeps heat in during soak; resets after resume).
 {if filament_type[initial_extruder]!="PLA" && filament_type[initial_extruder]!="TPU"}
 M140 S[bed_temperature_initial_layer_single] ; hold bed at initial-layer temp
+M106 P3 S0 ; chamber fan off during soak
 M400 U1 ; heat soak — resume to continue
+M106 P3 S0 ; chamber fan off after resume (stock filament start may raise it again later)
 {endif}
 ;===== Jaeitee PrintFarmButton Bed Heat Soak =====
 ```
