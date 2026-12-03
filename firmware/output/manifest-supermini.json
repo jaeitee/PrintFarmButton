@@ -1,17 +1,20 @@
 {
-  "name": "PrintFarmButton SuperMini v1.0.14",
-  "version": "1.0.14",
+  "name": "PrintFarmButton SuperMini v1.0.15",
+  "version": "1.0.15",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "printfarmbutton-supermini-esp32s3.ota.bin",
-        "md5": "a59f09b9f8e92a0de82ddd8299127378"
+        "md5": "cf7f9b1c3aac688ded06b1a14e0cd330",
+        "sha256": "81a1c1822e6374144bb40fc55227858d3a6dd2a7f450805a470bf2078de29ea9"
       },
       "parts": [
         {
           "path": "printfarmbutton-supermini-esp32s3.factory.bin",
-          "offset": 0
+          "offset": 0,
+          "md5": "df1955e066b8b027f62ddec9ebb77671",
+          "sha256": "39b22cc25c82dbf0ca4863b006b899087192aa5cdb2ce6d70d3ce47201504bb7"
         }
       ],
       "project": "spuder.printfarmbutton"
@@ -20,12 +23,15 @@
       "chipFamily": "ESP32-C3",
       "ota": {
         "path": "printfarmbutton-supermini-esp32c3.ota.bin",
-        "md5": "bcbc93bcc6e95a8d31567b0348fbf4f8"
+        "md5": "f0e13902a284f4df18ac34def3dc3a7b",
+        "sha256": "e5ed01eaea4f19eb7b43d0d8af741004e2fdda3e3b84d96cef31b3d8cf4f44a1"
       },
       "parts": [
         {
           "path": "printfarmbutton-supermini-esp32c3.factory.bin",
-          "offset": 0
+          "offset": 0,
+          "md5": "a4d77ba3fd36d8403872699f55501704",
+          "sha256": "d95638ef48598a8ca6740994b41c0f1b9aa7066d4feaa61dc479d10ae18e7af1"
         }
       ],
       "project": "spuder.printfarmbutton"

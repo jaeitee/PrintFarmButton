@@ -1,17 +1,20 @@
 {
-  "name": "PrintFarmButton Zero v1.0.14",
-  "version": "1.0.14",
+  "name": "PrintFarmButton Zero v1.0.15",
+  "version": "1.0.15",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "printfarmbutton-zero-esp32s3.ota.bin",
-        "md5": "c7b40eaed09646a3a62df895450f1718"
+        "md5": "0655a089e370badddb8a0f06cd406361",
+        "sha256": "26ee7b8c57393027bebadf7359f613196e05bec753f45adcf6b75e879d4966c6"
       },
       "parts": [
         {
           "path": "printfarmbutton-zero-esp32s3.factory.bin",
-          "offset": 0
+          "offset": 0,
+          "md5": "ccc76a974bfce5d0b1aa0ceca72a3ed3",
+          "sha256": "9dd1bb9d36333223cfd246650649bd829c472862681827036cd061f19cc2fa71"
         }
       ],
       "project": "spuder.printfarmbutton"
@@ -20,12 +23,15 @@
       "chipFamily": "ESP32-C3",
       "ota": {
         "path": "printfarmbutton-zero-esp32c3.ota.bin",
-        "md5": "2d12f87f1b9ab20ccbab4902a3d0bf06"
+        "md5": "9e804797b4db63de20bbab0a3aa27554",
+        "sha256": "31f31730d0c7660c8a79ffd4c9c05e4be3199e122453d22036408b6dbdd8474d"
       },
       "parts": [
         {
           "path": "printfarmbutton-zero-esp32c3.factory.bin",
-          "offset": 0
+          "offset": 0,
+          "md5": "9ae77691781179d4dcbec20e979c2a78",
+          "sha256": "af4bdb7326f31bf6732ff7ac5276fc90fd993a1b415bc00537cf0fbc48d62097"
         }
       ],
       "project": "spuder.printfarmbutton"

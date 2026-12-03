@@ -1,17 +1,20 @@
 {
-  "name": "PrintFarmButton ATOM Matrix v1.0.14",
-  "version": "1.0.14",
+  "name": "PrintFarmButton ATOM Matrix v1.0.15",
+  "version": "1.0.15",
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
         "path": "printfarmbutton-atom-matrix-esp32.ota.bin",
-        "md5": "c96c725de5cda75a66392b3663fdc67e"
+        "md5": "a87ce2afecc85f112426e069a62be14d",
+        "sha256": "859a58475aeba6efed7d2c493034a6e80a7611d5fbeb64f760a29b05e6ea7ea3"
       },
       "parts": [
         {
           "path": "printfarmbutton-atom-matrix-esp32.factory.bin",
-          "offset": 0
+          "offset": 0,
+          "md5": "5971f585b1d7615d0f3845272087b6de",
+          "sha256": "988abfbeef61b46950c48dc3389d9c252a8f3edb7cb22718962462c2362de7ed"
         }
       ],
       "project": "spuder.printfarmbutton"
